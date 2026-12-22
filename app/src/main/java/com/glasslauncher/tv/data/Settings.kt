@@ -369,7 +369,7 @@ class Settings(private val ctx: Context) {
     var heroIntervalSec: Int get() = i("heroIntervalSec", 9); set(v) = putI("heroIntervalSec", v.coerceIn(3, 60))
     /** logo | text | hidden */
     var titleMode: String get() = s("titleMode", "logo"); set(v) = putS("titleMode", v)
-    var titleScale: Float get() = f("titleScale", 0.8f); set(v) = putF("titleScale", v.coerceIn(0.5f, 2.2f))
+    var titleScale: Float get() = f("titleScale", 0.68f); set(v) = putF("titleScale", v.coerceIn(0.5f, 2.2f))
     var showMeta: Boolean get() = b("showMeta", true); set(v) = putB("showMeta", v)
     var showGenres: Boolean get() = b("showGenres", true); set(v) = putB("showGenres", v)
     var showSynopsis: Boolean get() = b("showSynopsis", true); set(v) = putB("showSynopsis", v)
@@ -377,8 +377,8 @@ class Settings(private val ctx: Context) {
     var synopsisOnFocus: Boolean get() = b("synopsisOnFocus", true); set(v) = putB("synopsisOnFocus", v)
     /** Back on the home screen starts the screensaver (like Apple TV). */
     var backSaver: Boolean get() = b("backSaver", true); set(v) = putB("backSaver", v)
-    var synopsisScale: Float get() = f("synopsisScale", 1.1f); set(v) = putF("synopsisScale", v.coerceIn(0.6f, 2.0f))
-    var synopsisLines: Int get() = i("synopsisLines", 5); set(v) = putI("synopsisLines", v.coerceIn(1, 8))
+    var synopsisScale: Float get() = f("synopsisScale", 0.82f); set(v) = putF("synopsisScale", v.coerceIn(0.6f, 2.0f))
+    var synopsisLines: Int get() = i("synopsisLines", 3); set(v) = putI("synopsisLines", v.coerceIn(1, 8))
     /** window (dots on a pill) | liquid (liquid-glass drops, no pill) | progress | hidden */
     var dotsMode: String get() = s("dotsMode", "hidden"); set(v) = putS("dotsMode", v)
     /** apple (Apple TV: the new picture opens up from the side with parallax) | slide (push) | fade */
