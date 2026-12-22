@@ -801,7 +801,7 @@ class Settings(private val ctx: Context) {
     /** Pressing further at the edge of the dock nudges the icon, like tvOS. */
     var edgeBounce: Boolean get() = b("edgeBounce", true); set(v) = putB("edgeBounce", v)
     /** The selected icon rises a little, like tvOS. */
-    var tileLift: Boolean get() = b("tileLift", false); set(v) = putB("tileLift", v)
+    var tileLift: Boolean get() = b("tileLift", true); set(v) = putB("tileLift", v)
     var showClock: Boolean get() = b("showClock", false); set(v) = putB("showClock", v)
     /** The settings button at the top: its glyph (sliders, gear, dots, menu, person or "hello") and its frame (square, circle, none). */
     var settingsIcon: String get() = s("settingsIcon", "sliders"); set(v) = putS("settingsIcon", v)
@@ -867,7 +867,7 @@ class Settings(private val ctx: Context) {
     /** The country whose streaming offers are used (platform names, title links, platform rows): "" = the TV's own. */
     var watchCountry: String get() = s("watchCountry", ""); set(v) = putS("watchCountry", v.trim().uppercase())
     /** Apps in one row of the dock. */
-    var dockColumns: Int get() = i("dockColumns", 7); set(v) = putI("dockColumns", v.coerceIn(4, 10))
+    var dockColumns: Int get() = i("dockColumns", 6); set(v) = putI("dockColumns", v.coerceIn(4, 10))
     /** The dock as one strip from edge to edge: every app in it, the selected one in the middle, the strip moves. */
     var dockStrip: Boolean get() = b("dockStrip", false); set(v) = putB("dockStrip", v)
     /** No glass behind the dock: only the icons. */
