@@ -37,6 +37,8 @@ android {
     productFlavors {
         create("github") {
             dimension = "store"
+            // Install this experimental build alongside the original Glassio instead of updating it.
+            applicationIdSuffix = ".test"
             buildConfigField("boolean", "PLAY", "false")
         }
         create("play") {
