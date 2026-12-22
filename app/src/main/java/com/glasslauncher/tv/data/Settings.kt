@@ -369,7 +369,7 @@ class Settings(private val ctx: Context) {
     var heroIntervalSec: Int get() = i("heroIntervalSec", 9); set(v) = putI("heroIntervalSec", v.coerceIn(3, 60))
     /** logo | text | hidden */
     var titleMode: String get() = s("titleMode", "logo"); set(v) = putS("titleMode", v)
-    var titleScale: Float get() = f("titleScale", 0.8f); set(v) = putF("titleScale", v.coerceIn(0.5f, 2.2f))
+    var titleScale: Float get() = f("titleScale", 0.68f); set(v) = putF("titleScale", v.coerceIn(0.5f, 2.2f))
     var showMeta: Boolean get() = b("showMeta", true); set(v) = putB("showMeta", v)
     var showGenres: Boolean get() = b("showGenres", true); set(v) = putB("showGenres", v)
     var showSynopsis: Boolean get() = b("showSynopsis", true); set(v) = putB("showSynopsis", v)
@@ -377,8 +377,8 @@ class Settings(private val ctx: Context) {
     var synopsisOnFocus: Boolean get() = b("synopsisOnFocus", true); set(v) = putB("synopsisOnFocus", v)
     /** Back on the home screen starts the screensaver (like Apple TV). */
     var backSaver: Boolean get() = b("backSaver", true); set(v) = putB("backSaver", v)
-    var synopsisScale: Float get() = f("synopsisScale", 1.1f); set(v) = putF("synopsisScale", v.coerceIn(0.6f, 2.0f))
-    var synopsisLines: Int get() = i("synopsisLines", 5); set(v) = putI("synopsisLines", v.coerceIn(1, 8))
+    var synopsisScale: Float get() = f("synopsisScale", 0.82f); set(v) = putF("synopsisScale", v.coerceIn(0.6f, 2.0f))
+    var synopsisLines: Int get() = i("synopsisLines", 3); set(v) = putI("synopsisLines", v.coerceIn(1, 8))
     /** window (dots on a pill) | liquid (liquid-glass drops, no pill) | progress | hidden */
     var dotsMode: String get() = s("dotsMode", "hidden"); set(v) = putS("dotsMode", v)
     /** apple (Apple TV: the new picture opens up from the side with parallax) | slide (push) | fade */
@@ -801,7 +801,7 @@ class Settings(private val ctx: Context) {
     /** Pressing further at the edge of the dock nudges the icon, like tvOS. */
     var edgeBounce: Boolean get() = b("edgeBounce", true); set(v) = putB("edgeBounce", v)
     /** The selected icon rises a little, like tvOS. */
-    var tileLift: Boolean get() = b("tileLift", false); set(v) = putB("tileLift", v)
+    var tileLift: Boolean get() = b("tileLift", true); set(v) = putB("tileLift", v)
     var showClock: Boolean get() = b("showClock", false); set(v) = putB("showClock", v)
     /** The settings button at the top: its glyph (sliders, gear, dots, menu, person or "hello") and its frame (square, circle, none). */
     var settingsIcon: String get() = s("settingsIcon", "sliders"); set(v) = putS("settingsIcon", v)
@@ -867,7 +867,7 @@ class Settings(private val ctx: Context) {
     /** The country whose streaming offers are used (platform names, title links, platform rows): "" = the TV's own. */
     var watchCountry: String get() = s("watchCountry", ""); set(v) = putS("watchCountry", v.trim().uppercase())
     /** Apps in one row of the dock. */
-    var dockColumns: Int get() = i("dockColumns", 7); set(v) = putI("dockColumns", v.coerceIn(4, 10))
+    var dockColumns: Int get() = i("dockColumns", 6); set(v) = putI("dockColumns", v.coerceIn(4, 10))
     /** The dock as one strip from edge to edge: every app in it, the selected one in the middle, the strip moves. */
     var dockStrip: Boolean get() = b("dockStrip", false); set(v) = putB("dockStrip", v)
     /** No glass behind the dock: only the icons. */
