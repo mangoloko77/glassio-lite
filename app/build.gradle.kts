@@ -21,7 +21,14 @@ android {
             rootProject.file("local.properties").takeIf { it.exists() }?.inputStream()?.use { load(it) }
         }
         buildConfigField("String", "TRAKT_CLIENT_ID", "\"${props.getProperty("TRAKT_CLIENT_ID", "")}\"")
-        buildConfigField("String", "NUVIO_ANON_KEY", "\"${props.getProperty("NUVIO_ANON_KEY", "")}\"")
+        // Nuvio publishes this client key for public integrations. A local override is still supported.
+        // This keeps CI builds functional even though local.properties is intentionally not committed.
+        val nuvioAnonKey = props.getProperty("NUVIO_ANON_KEY", "").ifBlank {
+            System.getenv("NUVIO_ANON_KEY").orEmpty()
+        }.ifBlank {
+            "sb_publishable_1Clq8rlTVACkdcZuqr6_AD__xUUC_EN"
+        }
+        buildConfigField("String", "NUVIO_ANON_KEY", "\"$nuvioAnonKey\"")
         buildConfigField("String", "SIMKL_CLIENT_ID", "\"${props.getProperty("SIMKL_CLIENT_ID", "")}\"")
         // "Support me" (Settings → About): the private Google Form a gift card code is sent to. Empty: not offered.
         buildConfigField("String", "SUPPORT_FORM", "\"${props.getProperty("SUPPORT_FORM", "")}\"")
