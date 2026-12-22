@@ -11,7 +11,7 @@ object OldDefaults {
         // The carousel
         "appCatalogsOn" to false, "artChoice" to "best", "badgeKinds" to "res,hdr,rel,audio,size,addon", "badgePlace" to "facts", "badgeStyle" to "outline", "comfyImdb" to false, "comfyPos" to "cl",
         "continueJump" to true, "continueMode" to "first", "dotsMode" to "liquid", "dotsScale" to 0.8f, "heroButtonLook" to "theme", "heroButtons" to "apple", "heroLayout" to "compact", "heroPlus" to false,
-        "homeFirstSlide" to true, "playAtOnce" to false, "shadeStrength" to 100, "shadeTint" to false, "srcBadges" to false, "synopsisScale" to 1f, "titleScale" to 0.6f, "trailerVolume" to 50,
+        "homeFirstSlide" to true, "playAtOnce" to false, "shadeStrength" to 100, "shadeTint" to false, "srcBadges" to false, "synopsisScale" to 0.82f, "titleScale" to 0.68f, "trailerVolume" to 50,
         // The dock and the look
         "dockStrip" to true, "folderPos" to -1, "blurRadius" to 8, "boldText" to false, "focusColor" to false, "fontFace" to "inter", "glow" to "color", "glowSize" to 1.6f, "refraction" to 10,
         "skinAlpha" to 0.4f, "skinColor" to "none", "skinPlain" to true, "textSize" to 100, "tileZoom" to "tile", "tilesEverywhere" to false, "tilesFill" to true, "tilesGap" to 17, "tilesGlowAmount" to 1f,
