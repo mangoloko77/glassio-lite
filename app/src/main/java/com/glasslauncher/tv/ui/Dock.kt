@@ -1308,7 +1308,12 @@ private fun TileFrame(
                     shadowElevation = shadow.toPx()
                     this.shape = shape; clip = cut
                     ambientShadowColor = Color.Black; spotShadowColor = Color.Black
-                },
+                }
+                .border(
+                    width = if (focused) (1.8f * s).dp else 0.dp,
+                    color = Color.White.copy(alpha = if (focused) 0.92f else 0f),
+                    shape = shape,
+                ),
         ) {
             plate(focused, r)
             if (moving) {
